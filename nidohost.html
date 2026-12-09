@@ -3,184 +3,202 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NidoHost · Tu alojamiento en buenas manos, sin perder el control</title>
-  <meta name="description" content="NidoHost opera tu departamento de Airbnb en Miraflores y Barranco. Tú apruebas los gastos, ves fotos de cada limpieza y recibes un reporte por propiedad. Comisión de 20 % solo sobre reservas cobradas.">
-  <meta property="og:title" content="NidoHost · Tu alojamiento en buenas manos, sin perder el control">
+  <title>NidoHost · Tu depa trabaja por ti, tú sigues al mando</title>
+  <meta name="description" content="NidoHost opera tu departamento de Airbnb en Miraflores y Barranco: reservas, huéspedes, limpieza con fotos y un reporte por propiedad. Comisión de 20 % solo sobre reservas cobradas, sin permanencia.">
+  <meta property="og:title" content="NidoHost · Tu depa trabaja por ti, tú sigues al mando">
   <meta property="og:description" content="Comisión clara, evidencia en cada estadía y cero ataduras.">
   <meta property="og:image" content="img/mockup-nidohost.jpg">
   <link rel="icon" href="favicon.svg">
-  <link rel="stylesheet" href="css/landing.css">
   <link rel="stylesheet" href="css/nidohost.css">
 </head>
 <body>
 <!-- Página comercial de NidoHost (curso Emprendimiento de Negocios Sostenibles: Formulación, UPC 2026-2) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10h4a1.5 1.5 0 010 3h-3a1.5 1.5 0 000 3h4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 13l18-8-6 16-3-7z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h14"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M11 11l8-8M16 6l2 2"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19l7-7"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M16 4.5a3.5 3.5 0 010 7M21 20c0-3-1.6-5.2-4-5.8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
 <header class="nav" id="nav">
-  <div class="contenedor">
+  <div class="wrap nav-in">
     <a class="marca" href="#inicio" aria-label="NidoHost, inicio"><img src="img/logo-isotipo.svg" alt=""><span>NidoHost</span></a>
-    <nav class="nav-links" aria-label="Secciones">
-      <a href="#diferencia">Por qué NidoHost</a><a href="#como">Cómo funciona</a><a href="#app">La app</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#como">Cómo funciona</a><a href="#app">La app</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a>
     </nav>
-    <div class="nav-acciones">
-      <a class="btn btn-acento" href="#contacto-form">Quiero mi evaluación gratis</a>
-    </div>
-    <button class="menu-btn" id="menu" aria-label="Abrir menú" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <a class="btn btn-sol nav-cta" href="#contacto">Evalúa tu depa gratis</a>
+    <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main id="inicio">
-  <section class="nh-hero">
-    <div class="contenedor">
+  <section class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="wrap hero-in">
       <div>
-        <span class="etiqueta nh-etiqueta">Administración de Airbnb en Miraflores y Barranco</span>
-        <h1>Tu alojamiento en buenas manos, <em>sin perder el control</em></h1>
-        <p class="lead">Nos encargamos de reservas, huéspedes, limpieza y mantenimiento. Tú apruebas cada gasto extra y ves cómo quedó tu departamento, desde el celular.</p>
-        <div class="hero-cta">
-          <a class="btn btn-acento" href="#contacto-form">Evalúa tu departamento gratis</a>
-          <a class="btn nh-btn-claro" href="#como">Ver cómo funciona</a>
+        <span class="chip">Administración de Airbnb · Miraflores y Barranco</span>
+        <h1>Tu depa trabaja por ti.<br><span class="resalta">Tú sigues al mando.</span></h1>
+        <p class="lead">Nos ocupamos de reservas, huéspedes, limpieza y mantenimiento. Tú ves fotos de cada limpieza y un reporte claro de lo que ganó tu departamento, desde el celular.</p>
+        <div class="ctas">
+          <a class="btn btn-sol" href="#contacto">Evalúa tu depa gratis <svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-borde" href="#app">Ver la app</a>
         </div>
-        <ul class="nh-garantias">
-          <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Comisión publicada: 20 %</li>
-          <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Sin permanencia forzosa</li>
-          <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Fotos de cada servicio</li>
+        <ul class="confianza">
+          <li><svg class="ico"><use href="#i-check"/></svg>Comisión publicada: 20 %</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Sin permanencia</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Fotos de cada limpieza</li>
         </ul>
       </div>
-      <div class="nh-hero-visual">
-        <div class="navegador"><div class="barra"><i></i><i></i><i></i></div>
-          <img src="img/app-reportes.jpg" alt="Reporte del propietario con ingresos, gastos y neto del periodo" width="1280" height="800"></div>
-        <div class="hero-movil"><img src="img/app-tareas.jpg" alt="Checklist de limpieza con fotos de evidencia en el celular" width="390" height="844"></div>
-        <div class="nh-flotante f1"><b>✓</b> Limpieza completada · 6 fotos</div>
-        <div class="nh-flotante f2"><b>S/</b> Gasto de S/ 120 esperando tu aprobación</div>
+      <div class="hero-vis">
+        <div class="laptop">
+          <div class="pantalla"><img src="img/app-panel.jpg" alt="Panel de NidoHost con llegadas, salidas y pendientes del día" width="1280" height="800"></div>
+          <div class="base"></div>
+        </div>
+        <div class="cel"><img src="img/app-tareas.jpg" alt="Checklist de limpieza con fotos de evidencia en el celular" width="390" height="844"></div>
+        <div class="globo g1"><span class="pto verde"><svg class="ico"><use href="#i-camera"/></svg></span><div><b>Limpieza lista</b><small>Loft Barranco · 6 fotos</small></div></div>
+        <div class="globo g2"><span class="pto mar"><svg class="ico"><use href="#i-key"/></svg></span><div><b>Check-in confirmado</b><small>3 noches · Miraflores</small></div></div>
+        <div class="globo g3"><span class="pto sol"><svg class="ico"><use href="#i-chart"/></svg></span><div><b>Reporte del mes</b><small>Ingresos, gastos y neto</small></div></div>
       </div>
     </div>
   </section>
 
-  <section class="nh-cifras" aria-label="El mercado en Miraflores">
-    <div class="contenedor">
-      <div class="nh-cifra"><strong>356</strong><span>anuncios activos de Airbnb en Miraflores</span></div>
-      <div class="nh-cifra"><strong>45,9 %</strong><span>de ocupación promedio: hay espacio para crecer</span></div>
-      <div class="nh-cifra"><strong>81 %</strong><span>de los huéspedes son internacionales</span></div>
-      <p class="nh-fuente">Fuente: AirROI, datos de Miraflores actualizados al 1 de octubre de 2026.</p>
+  <div class="wrap cifras aparece" aria-label="El mercado en Miraflores">
+    <div><strong>356</strong><span>anuncios activos de Airbnb en Miraflores</span></div>
+    <div><strong class="sol-t">45,9 %</strong><span>de ocupación promedio: hay espacio para crecer</span></div>
+    <div><strong>81 %</strong><span>de huéspedes internacionales</span></div>
+    <p class="fuente">Fuente: AirROI, datos de Miraflores con corte al 1 de octubre de 2026.</p>
+  </div>
+
+  <section class="sec" aria-labelledby="t-dolor">
+    <div class="wrap">
+      <div class="titulo aparece"><span class="chip sol-c">¿Te suena familiar?</span>
+        <h2 id="t-dolor">Alquilar por Airbnb no debería quitarte el sueño</h2></div>
+      <div class="dolores">
+        <article class="card aparece"><div class="ic coral"><svg class="ico"><use href="#i-chat"/></svg></div><h3>Mensajes a las 2 a. m.</h3><p>Huéspedes que preguntan por la clave del wifi o llegan antes de tiempo.</p></article>
+        <article class="card aparece"><div class="ic sol"><svg class="ico"><use href="#i-coin"/></svg></div><h3>Cobros que no entiendes</h3><p>Liquidaciones con cargos que nadie te explicó antes.</p></article>
+        <article class="card aparece"><div class="ic mar"><svg class="ico"><use href="#i-search"/></svg></div><h3>¿Quedó limpio?</h3><p>No sabes cómo dejaron tu depa hasta que llega una mala reseña.</p></article>
+        <article class="card aparece"><div class="ic verde"><svg class="ico"><use href="#i-clock"/></svg></div><h3>Contratos que amarran</h3><p>Permanencias de 6 a 12 meses con penalidad si te quieres ir.</p></article>
+      </div>
     </div>
   </section>
 
-  <section class="bloque" id="diferencia" aria-labelledby="t-dif">
-    <div class="contenedor">
-      <div class="titulo-seccion"><span class="etiqueta">Por qué NidoHost</span>
-        <h2 id="t-dif">Lo que una administradora típica te cobra en confianza, nosotros lo eliminamos</h2></div>
-      <div class="nh-vs">
-        <div class="nh-vs-col antes">
+  <section class="sec tinte" id="como" aria-labelledby="t-como">
+    <div class="wrap">
+      <div class="titulo aparece"><span class="chip suave">Cómo funciona</span><h2 id="t-como">Empiezas en cuatro pasos</h2></div>
+      <ol class="pasos">
+        <li class="aparece"><span class="num">1</span><div class="ic mar"><svg class="ico"><use href="#i-search"/></svg></div><h3>Evaluamos tu depa</h3><p>Revisamos el inmueble, el reglamento del edificio y su potencial con datos del distrito.</p></li>
+        <li class="aparece"><span class="num">2</span><div class="ic sol"><svg class="ico"><use href="#i-sliders"/></svg></div><h3>Acordamos las reglas</h3><p>Defines el tope de gastos menores y qué servicios quieres. Lo que lo supere, te lo consultamos.</p></li>
+        <li class="aparece"><span class="num">3</span><div class="ic verde"><svg class="ico"><use href="#i-key"/></svg></div><h3>Operamos el día a día</h3><p>Reservas, huéspedes, limpieza y mantenimiento con personal evaluado.</p></li>
+        <li class="aparece"><span class="num">4</span><div class="ic coral"><svg class="ico"><use href="#i-chart"/></svg></div><h3>Ves todo en la app</h3><p>Fotos de cada limpieza y un reporte de ingresos y gastos por propiedad.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="t-vs">
+    <div class="wrap">
+      <div class="titulo aparece"><span class="chip suave">Por qué NidoHost</span><h2 id="t-vs">La diferencia está en la confianza</h2></div>
+      <div class="vs">
+        <div class="vs-col aparece">
           <h3>Administradora típica</h3>
           <ul>
-            <li>Comisión que no se publica y cargos que aparecen en la liquidación</li>
-            <li>Promesas de hasta 90 % de ocupación</li>
-            <li>Contratos de 6 a 12 meses con penalidad por salida</li>
-            <li>Te enteras del gasto cuando ya está hecho</li>
+            <li><svg class="ico x"><use href="#i-x"/></svg>Comisión que no se publica y cargos que aparecen en la liquidación</li>
+            <li><svg class="ico x"><use href="#i-x"/></svg>Promesas de ocupación difíciles de comprobar</li>
+            <li><svg class="ico x"><use href="#i-x"/></svg>Contratos de 6 a 12 meses con penalidad por salida</li>
+            <li><svg class="ico x"><use href="#i-x"/></svg>Te enteras del estado del depa por las reseñas</li>
           </ul>
         </div>
-        <div class="nh-vs-col despues">
+        <div class="vs-col nh aparece">
+          <span class="sello">Con NidoHost</span>
           <h3>NidoHost</h3>
           <ul>
-            <li>20 % sobre reservas cobradas, publicado desde el primer día</li>
-            <li>Proyecciones con datos reales del distrito</li>
-            <li>Te vas cuando quieras, sin penalidad</li>
-            <li>Todo gasto extra pasa por tu aprobación y dentro del tope que acordamos</li>
+            <li><svg class="ico ok"><use href="#i-check"/></svg>20 % sobre reservas cobradas, publicado desde el primer día</li>
+            <li><svg class="ico ok"><use href="#i-check"/></svg>Proyecciones con datos reales del distrito</li>
+            <li><svg class="ico ok"><use href="#i-check"/></svg>Te vas cuando quieras, sin penalidad</li>
+            <li><svg class="ico ok"><use href="#i-check"/></svg>Cada limpieza se cierra con checklist y fotos que ves en la app</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="bloque nh-eric" aria-labelledby="t-eric">
-    <div class="contenedor">
-      <div class="titulo-seccion"><span class="etiqueta">Nuestra estrategia</span><h2 id="t-eric">Menos fricción, más control</h2>
-        <p class="lead">Así se construye un servicio distinto al de la competencia.</p></div>
-      <div class="grid-4">
-        <article class="tarjeta nh-e"><span class="nh-pill">Eliminamos</span><h3>Cargos ocultos y permanencia forzosa</h3><p>Sin sorpresas en tu liquidación y sin contratos que te amarren.</p></article>
-        <article class="tarjeta nh-r"><span class="nh-pill">Reducimos</span><h3>Paquetes que no pediste</h3><p>Fotografía o interiorismo solo si los necesitas, cotizados aparte.</p></article>
-        <article class="tarjeta nh-i"><span class="nh-pill">Incrementamos</span><h3>Reportes y evidencia</h3><p>Ingresos, gastos e incidencias por propiedad, con fotos de cada servicio.</p></article>
-        <article class="tarjeta nh-c"><span class="nh-pill">Creamos</span><h3>Auditoría de inventario y sostenibilidad</h3><p>Revisión entre estadías y un protocolo verificable de agua, energía e insumos.</p></article>
+  <section class="sec tinte" id="app" aria-labelledby="t-app">
+    <div class="wrap">
+      <div class="titulo aparece"><span class="chip suave">La app del propietario</span>
+        <h2 id="t-app">Todo lo que pasa en tu depa, en tu bolsillo</h2>
+        <p class="lead">Capturas reales de nuestro prototipo funcional.</p></div>
+      <div class="galeria">
+        <figure class="aparece"><img src="img/app-reportes.jpg" alt="Reporte del propietario con ingresos, gastos y neto del periodo" width="1280" height="800" loading="lazy"><figcaption><b>Reporte por propiedad</b>Ingresos, gastos y neto del periodo, exportable para tu contador.</figcaption></figure>
+        <figure class="g-cel aparece"><img src="img/app-tareas.jpg" alt="Checklist de limpieza con fotos en el celular" width="390" height="844" loading="lazy"><figcaption><b>Limpieza con fotos</b>Sin checklist completo y fotos, el servicio no se cierra.</figcaption></figure>
+        <figure class="aparece"><img src="img/app-reserva.jpg" alt="Formulario de reserva con calendario que bloquea fechas ocupadas" width="1280" height="800" loading="lazy"><figcaption><b>Reservas sin cruces</b>El calendario bloquea las fechas ocupadas.</figcaption></figure>
+        <figure class="aparece"><img src="img/app-panel.jpg" alt="Panel con llegadas, salidas y pendientes del día" width="1280" height="800" loading="lazy"><figcaption><b>Panel del día</b>Llegadas, salidas y pendientes de un vistazo.</figcaption></figure>
       </div>
+      <p class="pronto"><span class="chip sol-c">Próximamente</span>Aprobar gastos extraordinarios directamente desde la app.</p>
     </div>
   </section>
 
-  <section class="bloque" id="como" style="background:var(--fondo)" aria-labelledby="t-como">
-    <div class="contenedor">
-      <div class="titulo-seccion"><span class="etiqueta">Cómo funciona</span><h2 id="t-como">Empiezas en cuatro pasos</h2></div>
-      <div class="pasos">
-        <div class="paso"><h3>Evaluamos tu departamento</h3><p>Revisamos el inmueble, el reglamento del edificio y su potencial de ocupación.</p></div>
-        <div class="paso"><h3>Acordamos los topes</h3><p>Defines hasta cuánto podemos gastar sin consultarte y qué servicios quieres.</p></div>
-        <div class="paso"><h3>Operamos el día a día</h3><p>Reservas, huéspedes, limpieza y mantenimiento con proveedores evaluados.</p></div>
-        <div class="paso"><h3>Recibes tu reporte</h3><p>Ingresos, gastos, fotos e incidencias de cada propiedad, cada mes.</p></div>
+  <section class="sec" id="precio" aria-labelledby="t-precio">
+    <div class="wrap precio">
+      <div class="aparece">
+        <span class="chip sol-c">Precio transparente</span>
+        <h2 id="t-precio">Si no alquilas, no pagas</h2>
+        <p class="lead">Cobramos una comisión solo sobre las reservas efectivamente cobradas. Sin cuota fija, sin letra pequeña.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="bloque" id="app" aria-labelledby="t-app">
-    <div class="contenedor">
-      <div class="titulo-seccion"><span class="etiqueta">La app del propietario</span><h2 id="t-app">Todo lo que pasa en tu departamento, en tu bolsillo</h2></div>
-      <img class="nh-mockup" src="img/mockup-nidohost.jpg" alt="Mockup de la app de NidoHost en laptop y celular, con reportes del propietario y checklist de limpieza con fotos" width="2400" height="1350">
-      <div class="grid-4 nh-funciones">
-        <article><h3>Panel en vivo</h3><p>Llegadas, salidas y pendientes del día.</p></article>
-        <article><h3>Reservas sin cruces</h3><p>El calendario bloquea fechas ocupadas.</p></article>
-        <article><h3>Servicios con fotos</h3><p>Sin checklist completo y fotos, no se cierra.</p></article>
-        <article><h3>Reporte por propiedad</h3><p>Exportable para tu contador.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="bloque nh-precio" id="precio" aria-labelledby="t-precio">
-    <div class="contenedor nh-precio-grid">
-      <div>
-        <span class="etiqueta" style="color:var(--acento)">Precio transparente</span>
-        <h2 id="t-precio">Solo ganamos cuando tú ganas</h2>
-        <p class="lead">Cobramos una comisión sobre las reservas efectivamente cobradas. Si no hay reservas, no pagas administración.</p>
-      </div>
-      <div class="nh-precio-card">
-        <div class="nh-precio-num">20 %</div>
-        <p>de cada reserva cobrada</p>
+      <div class="precio-card aparece">
+        <div class="precio-top"><span class="pct">20 %</span><span>de cada reserva cobrada</span></div>
         <ul>
-          <li>Reservas, huéspedes, check-in y check-out</li>
-          <li>Coordinación de limpieza y mantenimiento</li>
-          <li>Aprobación de gastos dentro de tus topes</li>
-          <li>Reporte mensual por propiedad</li>
-          <li>Sin permanencia mínima</li>
+          <li><svg class="ico ok"><use href="#i-check"/></svg>Reservas, huéspedes, check-in y check-out</li>
+          <li><svg class="ico ok"><use href="#i-check"/></svg>Limpieza y mantenimiento coordinados</li>
+          <li><svg class="ico ok"><use href="#i-check"/></svg>Fotos de cada servicio en la app</li>
+          <li><svg class="ico ok"><use href="#i-check"/></svg>Reporte mensual por propiedad</li>
+          <li><svg class="ico ok"><use href="#i-check"/></svg>Sin permanencia mínima</li>
         </ul>
-        <a class="btn btn-acento" href="#contacto-form">Quiero mi evaluación gratis</a>
+        <a class="btn btn-sol ancho" href="#contacto">Quiero mi evaluación gratis</a>
       </div>
     </div>
   </section>
 
-  <section class="bloque impacto" aria-labelledby="t-ods">
-    <div class="contenedor">
-      <div class="titulo-seccion"><span class="etiqueta">Impacto</span><h2 id="t-ods">Un alquiler más ordenado y más sostenible</h2></div>
-      <div class="ods">
-        <article class="ods-tarjeta ods8"><span class="ods-num">8</span>
-          <div><h3>Trabajo decente</h3><p>Personal de limpieza y mantenimiento con tareas, horarios y pagos claros.</p></div></article>
-        <article class="ods-tarjeta ods12"><span class="ods-num">12</span>
-          <div><h3>Consumo responsable</h3><p>Protocolo verificable de ahorro de agua y energía, e insumos de limpieza menos contaminantes.</p></div></article>
+  <section class="sec tinte" aria-labelledby="t-ods">
+    <div class="wrap">
+      <div class="titulo aparece"><span class="chip suave">Impacto</span><h2 id="t-ods">Un alquiler más ordenado y más sostenible</h2></div>
+      <div class="impacto">
+        <article class="card aparece"><div class="ic sol"><svg class="ico"><use href="#i-users"/></svg></div><h3>ODS 8 · Trabajo decente</h3><p>Personal de limpieza y mantenimiento con tareas, horarios y pagos claros.</p></article>
+        <article class="card aparece"><div class="ic verde"><svg class="ico"><use href="#i-leaf"/></svg></div><h3>ODS 12 · Consumo responsable</h3><p>Protocolo verificable de ahorro de agua y energía, e insumos de limpieza menos contaminantes.</p></article>
       </div>
     </div>
   </section>
 
-  <section class="bloque" id="preguntas" style="background:var(--fondo)" aria-labelledby="t-faq">
-    <div class="contenedor nh-faq">
-      <div class="titulo-seccion"><span class="etiqueta">Preguntas frecuentes</span><h2 id="t-faq">Lo que suelen preguntarnos</h2></div>
-      <details><summary>¿Qué pasa si necesito retirar mi departamento?</summary><p>Avísanos y lo retiramos sin penalidad. Solo se liquidan las reservas ya confirmadas.</p></details>
-      <details><summary>¿Quién decide los gastos?</summary><p>Tú. Acordamos un tope para gastos menores; todo lo que lo supere necesita tu aprobación en la app antes de hacerse.</p></details>
-      <details><summary>¿Cómo sé que limpiaron bien?</summary><p>Cada servicio se cierra con un checklist y fotos antes y después, que ves en la app.</p></details>
+  <section class="sec" id="preguntas" aria-labelledby="t-faq">
+    <div class="wrap faq">
+      <div class="titulo aparece"><span class="chip suave">Preguntas frecuentes</span><h2 id="t-faq">Lo que suelen preguntarnos</h2></div>
+      <details><summary>¿Qué pasa si quiero retirar mi departamento?</summary><p>Nos avisas y lo retiramos sin penalidad. Solo se liquidan las reservas ya confirmadas.</p></details>
+      <details><summary>¿Quién decide los gastos?</summary><p>Tú. Acordamos un tope para gastos menores; todo lo que lo supere te lo consultamos antes de hacerlo.</p></details>
+      <details><summary>¿Cómo sé que limpiaron bien?</summary><p>Cada limpieza se cierra con un checklist y fotos que ves en la app.</p></details>
       <details><summary>¿En qué distritos trabajan?</summary><p>Empezamos con un piloto en Miraflores y Barranco.</p></details>
     </div>
   </section>
 
-  <section class="contenedor" id="contacto-form" aria-labelledby="t-cta">
-    <div class="cta-final">
-      <div><h2 id="t-cta">Delegas la operación, no el control</h2>
-        <p class="lead">Déjanos tus datos y evaluamos gratis el potencial de tu departamento.</p></div>
-      <form class="formulario" id="form-nh">
+  <section class="wrap" id="contacto" aria-labelledby="t-cta">
+    <div class="cta">
+      <div class="blob b3"></div>
+      <div class="cta-txt">
+        <h2 id="t-cta">Delegas la operación, no el control</h2>
+        <p>Déjanos tus datos y evaluamos gratis el potencial de tu departamento.</p>
+      </div>
+      <form class="form" id="form-nh">
         <label>Nombre<input name="nombre" required autocomplete="name"></label>
         <label>Correo<input name="correo" type="email" required autocomplete="email"></label>
         <label>Distrito del inmueble<select name="distrito"><option>Miraflores</option><option>Barranco</option><option>Otro</option></select></label>
-        <button class="btn btn-acento" type="submit">Solicitar evaluación gratis</button>
+        <button class="btn btn-sol ancho" type="submit">Solicitar evaluación gratis</button>
         <div class="aviso" id="aviso" role="status">¡Gracias! Abrimos tu correo para enviar la solicitud.</div>
         <span class="nota">Usamos tus datos solo para contactarte. Ver <a href="privacidad.html">política de privacidad</a>.</span>
       </form>
@@ -188,14 +206,16 @@
   </section>
 </main>
 
-<footer>
-  <div class="contenedor">
-    <div><a class="marca" href="#inicio"><img src="img/logo-isotipo-claro.svg" alt=""><span style="color:#fff">NidoHost</span></a>
-      <p style="max-width:320px">Administración de alojamientos temporales con control del propietario. Lima, Perú.</p></div>
-    <div><h4>NidoHost</h4><ul><li><a href="#diferencia">Por qué NidoHost</a></li><li><a href="#como">Cómo funciona</a></li><li><a href="#precio">Precio</a></li></ul></div>
-    <div><h4>Contacto</h4><ul><li><a id="correo-contacto" href="#">contacto@nido.pe</a></li><li>Lima, Perú</li></ul></div>
-    <div><h4>Legal</h4><ul><li><a href="terminos.html">Términos y condiciones</a></li><li><a href="privacidad.html">Política de privacidad</a></li></ul></div>
-    <div class="legal"><span>© 2026 NidoHost. Proyecto académico – UPC, Emprendimiento de Negocios Sostenibles: Formulación.</span><span>Las cifras de mercado provienen de AirROI; la comisión es un supuesto del proyecto.</span></div>
+<footer class="pie">
+  <div class="wrap">
+    <div class="pie-in">
+      <div><a class="marca" href="#inicio"><img src="img/logo-isotipo-claro.svg" alt=""><span>NidoHost</span></a>
+        <p>Administración de alojamientos temporales con control del propietario. Lima, Perú.</p></div>
+      <div><h4>NidoHost</h4><a href="#como">Cómo funciona</a><a href="#app">La app</a><a href="#precio">Precio</a></div>
+      <div><h4>Contacto</h4><a id="correo-contacto" href="#">contacto@nido.pe</a><span>Lima, Perú</span></div>
+      <div><h4>Legal</h4><a href="terminos.html">Términos y condiciones</a><a href="privacidad.html">Política de privacidad</a></div>
+    </div>
+    <div class="legal"><span>© 2026 NidoHost. Proyecto académico, UPC, Emprendimiento de Negocios Sostenibles: Formulación.</span><span>Cifras de mercado: AirROI. La comisión es un supuesto del proyecto.</span></div>
   </div>
 </footer>
 
@@ -205,13 +225,16 @@
   correo.textContent = window.NIDO_CONTACTO; correo.href = "mailto:" + window.NIDO_CONTACTO;
   const nav = document.getElementById("nav"), menu = document.getElementById("menu");
   menu.onclick = () => { const a = nav.classList.toggle("abierto"); menu.setAttribute("aria-expanded", a); };
-  nav.querySelectorAll(".nav-links a").forEach(a => a.onclick = () => nav.classList.remove("abierto"));
+  nav.querySelectorAll(".links a").forEach(a => a.onclick = () => nav.classList.remove("abierto"));
+  addEventListener("scroll", () => nav.classList.toggle("sombra", scrollY > 8), { passive: true });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll(".aparece").forEach(el => io.observe(el));
   document.getElementById("form-nh").addEventListener("submit", e => {
     e.preventDefault();
     const f = e.target;
-    const cuerpo = `Nombre: ${f.nombre.value}%0ACorreo: ${f.correo.value}%0ADistrito: ${f.distrito.value}`;
+    const cuerpo = encodeURIComponent(`Nombre: ${f.nombre.value}\nCorreo: ${f.correo.value}\nDistrito: ${f.distrito.value}`);
     document.getElementById("aviso").style.display = "block";
-    location.href = `mailto:${window.NIDO_CONTACTO}?subject=Evaluación gratis NidoHost&body=${cuerpo}`;
+    location.href = `mailto:${window.NIDO_CONTACTO}?subject=${encodeURIComponent("Evaluación gratis NidoHost")}&body=${cuerpo}`;
   });
 </script>
 </body>
