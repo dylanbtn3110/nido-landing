@@ -152,6 +152,11 @@ p { margin: 0; }
 .pie a { text-decoration: none; } .pie a:hover { color: #fff; text-decoration: underline; }
 .legal { border-top: 1px solid rgba(255,255,255,.12); margin-top: 32px; padding-top: 22px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; }
 
+/* Video del recorrido */
+.demo { max-width: 960px; margin: 0 auto 56px; }
+.demo video { display: block; width: 100%; height: auto; border-radius: var(--r); background: var(--mar-osc); box-shadow: 0 30px 70px rgba(10,53,64,.22); }
+.demo-nota { text-align: center; color: var(--gris); font-size: 14px; margin-top: 14px; }
+
 /* Aparición suave al hacer scroll */
 .aparece { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
 .aparece.visible { opacity: 1; transform: none; }
