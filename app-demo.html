@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NidoHost · Demo interactiva de la app</title>
+  <meta name="description" content="Recorre el panel del propietario, las reservas, la app del personal y los reportes de NidoHost. Demo interactiva con capturas reales y datos de ejemplo.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/app-demo.css">
+</head>
+<body>
+<!-- Demo interactiva del prototipo (curso Emprendimiento de Negocios Sostenibles: Formulación, UPC 2026-2). Capturas reales, datos de ejemplo. -->
+<header class="top">
+  <a class="marca" href="nidohost.html"><img src="img/logo-isotipo.svg" alt="">NidoHost</a>
+  <a class="volver" href="nidohost.html">← Volver a la página de NidoHost</a>
+</header>
+<main class="wrap">
+  <h1>Prueba la app de NidoHost</h1>
+  <p class="sub">Recorre las cuatro pantallas principales del prototipo. En la pestaña «App del personal» puedes marcar el checklist y subir una foto: el servicio no se puede completar sin ambas cosas.</p>
+
+  <div class="tabs" role="tablist" aria-label="Pantallas de la app">
+    <button class="tab" role="tab" id="t-panel" aria-controls="p-panel" aria-selected="true">Panel del propietario</button>
+    <button class="tab" role="tab" id="t-reservas" aria-controls="p-reservas" aria-selected="false">Reservas</button>
+    <button class="tab" role="tab" id="t-personal" aria-controls="p-personal" aria-selected="false">App del personal</button>
+    <button class="tab" role="tab" id="t-reportes" aria-controls="p-reportes" aria-selected="false">Reportes</button>
+  </div>
+
+  <section class="panel on" id="p-panel" role="tabpanel" aria-labelledby="t-panel">
+    <div class="marco"><div class="barra"><i></i><i></i><i></i><span>nido · panel del propietario</span></div><img src="img/app-panel.jpg" alt="Panel del propietario con ingresos, ocupación, servicios e incidencias" width="1280" height="800"></div>
+    <aside class="nota"><h2>Ves tu negocio de un vistazo</h2><p>El propietario entra y encuentra lo importante sin pedir informes por WhatsApp.</p><ul><li>Ingresos y gastos del periodo</li><li>Ocupación de cada propiedad</li><li>Servicios hechos e incidencias abiertas</li></ul></aside>
+  </section>
+
+  <section class="panel" id="p-reservas" role="tabpanel" aria-labelledby="t-reservas" hidden>
+    <div class="marco"><div class="barra"><i></i><i></i><i></i><span>nido · reservas</span></div><img src="img/app-reserva.jpg" alt="Calendario de reservas con fechas ocupadas" width="1280" height="800"></div>
+    <aside class="nota"><h2>Cero reservas duplicadas</h2><p>Si las fechas ya están ocupadas, la app no deja crear otra reserva.</p><ul><li>Calendario por propiedad</li><li>Fechas ocupadas bloqueadas</li><li>Formulario de nueva reserva</li></ul><button class="btn sec" id="abrirModal" type="button">Ver formulario de nueva reserva</button></aside>
+  </section>
+
+  <section class="panel" id="p-personal" role="tabpanel" aria-labelledby="t-personal" hidden>
+    <div class="cel" id="cel"><div class="movil" id="movil">
+      <img src="img/app-tareas.jpg" alt="Pantalla Mis tareas con checklist de limpieza y botón para subir fotos" width="390" height="844">
+      <div class="num" id="num">0/3</div>
+      <button class="hot" id="h0" style="left:37px;top:361px;width:316px;height:38px" aria-label="Marcar: Cambiar sábanas y toallas"></button>
+      <button class="hot" id="h1" style="left:37px;top:402px;width:316px;height:38px" aria-label="Marcar: Limpiar baño y cocina"></button>
+      <button class="hot" id="h2" style="left:37px;top:443px;width:316px;height:38px" aria-label="Marcar: Reponer amenities"></button>
+      <div class="cb" id="c0" style="top:370px">✓</div><div class="cb" id="c1" style="top:411px">✓</div><div class="cb" id="c2" style="top:452px">✓</div>
+      <div class="evid" id="evid">Aún no hay evidencias.</div>
+      <button class="hot" id="foto" style="left:37px;top:584px;width:316px;height:52px" aria-label="Tomar o subir foto"></button>
+      <div class="aviso mal" id="aviso">Para completar: marcar los ítems obligatorios y subir al menos una foto.</div>
+      <button class="hot" id="fin" style="left:37px;top:726px;width:316px;height:52px" aria-label="Completar servicio"></button>
+    </div></div>
+    <aside class="nota"><h2>Sin checklist y fotos, no se cierra</h2><p>Prueba el flujo del personal de limpieza:</p><ul><li>Marca «Cambiar sábanas y toallas» y «Limpiar baño y cocina» (obligatorios)</li><li>Toca «Tomar o subir foto»</li><li>Toca «Completar servicio»</li></ul><button class="btn sec" id="reinicia" type="button">Reiniciar la prueba</button></aside>
+  </section>
+
+  <section class="panel" id="p-reportes" role="tabpanel" aria-labelledby="t-reportes" hidden>
+    <div class="marco"><div class="barra"><i></i><i></i><i></i><span>nido · reportes</span></div><img src="img/app-reportes.jpg" alt="Reporte por propiedad con ingresos, gastos y neto" width="1280" height="800"></div>
+    <aside class="nota"><h2>Sabes cuánto ganó tu depa</h2><p>Ingresos, gastos y neto por propiedad y por periodo, listos para exportar a CSV y enviar a tu contador.</p><ul><li>Un reporte por propiedad</li><li>Gastos con su respaldo</li><li>Exportación a CSV</li></ul></aside>
+  </section>
+
+  <p class="pie">Demo del prototipo de NidoHost. Capturas reales de la app con datos de ejemplo; el checklist de la pestaña «App del personal» es una simulación en esta página. Proyecto académico, UPC 2026-2.</p>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Formulario de nueva reserva"><div><img src="img/app-reserva-modal.jpg" alt="Formulario para crear una nueva reserva" width="640" height="600"><button class="btn" id="cerrarModal" type="button">Cerrar</button></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var tabs = document.querySelectorAll('.tab');
+  function show(id) {
+    tabs.forEach(function (t) { t.setAttribute('aria-selected', t.id === 't-' + id ? 'true' : 'false'); });
+    document.querySelectorAll('.panel').forEach(function (p) { var on = p.id === 'p-' + id; p.classList.toggle('on', on); p.hidden = !on; });
+    if (id === 'personal') fit();
+    if (history.replaceState) history.replaceState(null, '', '#' + id);
+  }
+  tabs.forEach(function (t) { t.addEventListener('click', function () { show(t.id.slice(2)); }); });
+
+  var toastT;
+  function toast(msg) { var t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 2600); }
+
+  $('abrirModal').addEventListener('click', function () { $('modal').classList.add('on'); });
+  $('cerrarModal').addEventListener('click', function () { $('modal').classList.remove('on'); });
+  $('modal').addEventListener('click', function (e) { if (e.target === $('modal')) $('modal').classList.remove('on'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') $('modal').classList.remove('on'); });
+
+  // Simulación del checklist del personal
+  var marcados = [false, false, false], foto = false, hecho = false;
+  function listo() { return marcados[0] && marcados[1] && foto; }
+  function pinta() {
+    for (var i = 0; i < 3; i++) $('c' + i).classList.toggle('on', marcados[i]);
+    $('num').textContent = marcados.filter(Boolean).length + '/3';
+    $('evid').textContent = foto ? '1 foto subida ✓' : 'Aún no hay evidencias.';
+    $('evid').style.color = foto ? '#2E7D5B' : '';
+    var a = $('aviso');
+    a.className = 'aviso ' + (listo() ? 'bien' : 'mal');
+    a.textContent = hecho ? 'Servicio completado y enviado al propietario.' : (listo() ? 'Todo listo: ya puedes completar el servicio.' : 'Para completar: marcar los ítems obligatorios y subir al menos una foto.');
+  }
+  [0, 1, 2].forEach(function (i) { $('h' + i).addEventListener('click', function () { if (hecho) return; marcados[i] = !marcados[i]; pinta(); }); });
+  $('foto').addEventListener('click', function () { if (hecho) return; foto = true; pinta(); toast('Foto subida: evidencia de la limpieza'); });
+  $('fin').addEventListener('click', function () {
+    if (hecho) return;
+    if (listo()) { hecho = true; pinta(); toast('Servicio completado: Loft Barranco Bohemio'); }
+    else toast('Marca los ítems obligatorios y sube al menos una foto');
+  });
+  $('reinicia').addEventListener('click', function () { marcados = [false, false, false]; foto = false; hecho = false; pinta(); });
+
+  // Ajusta el celular al ancho disponible
+  function fit() {
+    var cel = $('cel'), m = $('movil'); if (!cel.offsetParent) return;
+    var w = cel.clientWidth, s = Math.min(1, w / 390);
+    m.style.transform = 'scale(' + s + ')';
+    cel.style.height = (844 * s) + 'px';
+  }
+  window.addEventListener('resize', fit);
+
+  var h = (location.hash || '').slice(1);
+  if (['panel', 'reservas', 'personal', 'reportes'].indexOf(h) >= 0) show(h);
+  pinta();
+})();
+</script>
+</body>
+</html>
